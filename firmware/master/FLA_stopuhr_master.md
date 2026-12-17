@@ -18,8 +18,14 @@ It is responsible for all timing, race management, communication, storage, and u
 #### Wireless Communication
 - ESP-NOW packet reception
 - Remote station management
+- Receive queue (ESP-NOW callback only stores packets, the main loop processes them)
 - Duplicate packet detection and rejection
-- Future ACK and heartbeat support
+- ACK reply to remotes (protocol v2)
+- Heartbeat monitoring with online/offline status
+- Latency correction: event time = receive time - `ageUs` reported by the remote
+- Backwards compatible with protocol v1 remotes
+
+See [ESP-NOW protocol](../../docs/espnow_protocol.md).
 
 #### Web Dashboard
 - Wi-Fi Access Point
@@ -79,8 +85,6 @@ Current hardware platform:
 
 Planned future features:
 
-- ESP-NOW acknowledgements
-- Remote heartbeat monitoring
 - Battery status monitoring
 - Generic checkpoint system
 - External LCD display

@@ -188,9 +188,8 @@ This allows battery powered operation if required.
 
 Planned improvements:
 
-- Acknowledgement protocol for higher reliability
+- Slave firmware for protocol v2 (ACK, retries, latency correction)
 - Battery monitoring
-- Heartbeat monitoring of slave stations
 - CSV export
 - Extended statistics
 - Additional checkpoint support
