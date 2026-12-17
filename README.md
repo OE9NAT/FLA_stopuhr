@@ -189,7 +189,6 @@ This allows battery powered operation if required.
 Planned improvements:
 
 - Slave firmware for protocol v2 (ACK, retries, latency correction)
-
 - Battery monitoring
 - CSV export
 - Extended statistics
