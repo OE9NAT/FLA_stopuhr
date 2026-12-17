@@ -209,3 +209,7 @@ The architecture separates timing, event generation and visualization into dedic
 **Hardware:** ESP8266 / ESP32  
 **Communication:** ESP-NOW  
 **Application:** Firefighter training and FLA competitions
+
+---
+
+**Projektübersicht (Deutsch):** [docs/projekt.md](docs/projekt.md)
